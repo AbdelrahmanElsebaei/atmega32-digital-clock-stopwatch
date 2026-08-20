@@ -1,0 +1,28 @@
+# Build output
+build/
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.hex
+*.lss
+*.map
+
+# Eclipse / AVR Eclipse plugin
+.metadata/
+.settings/
+.cproject
+.project
+*.launch
+
+# Proteus autosaves and backups
+*.pdsbak
+*.pdsclip
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
